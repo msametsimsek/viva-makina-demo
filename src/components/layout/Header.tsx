@@ -34,6 +34,21 @@ export default function Header() {
   }, [pathname]);
 
   useEffect(() => {
+    if (!open) return;
+    const initialScrollY = window.scrollY;
+    const closeOnPageScroll = () => {
+      if (
+        window.matchMedia("(max-width: 991.98px)").matches &&
+        Math.abs(window.scrollY - initialScrollY) > 2
+      ) {
+        setOpen(false);
+      }
+    };
+    window.addEventListener("scroll", closeOnPageScroll, { passive: true });
+    return () => window.removeEventListener("scroll", closeOnPageScroll);
+  }, [open]);
+
+  useEffect(() => {
     const styles = getComputedStyle(document.documentElement);
     const enterAt =
       Number.parseFloat(styles.getPropertyValue("--header-scroll-enter")) || 88;
