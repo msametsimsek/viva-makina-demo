@@ -1,8 +1,9 @@
-import { createServer } from "vite";
+import { createServer, resolveConfig } from "vite";
 import { createElement } from "react";
 import { renderToString } from "react-dom/server";
 import { MemoryRouter, Routes, Route } from "react-router";
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "node:fs";
+const buildBase = (await resolveConfig({}, "build")).base;
 const vite = await createServer({
   server: { middlewareMode: true, hmr: false },
   appType: "custom",
@@ -89,7 +90,11 @@ try {
         const url = match[1].split("?")[0].split("#")[0];
         if (url.startsWith("data:") || url.startsWith("http")) continue;
         if (
-          !existsSync(url.startsWith("/") ? `dist${url}` : `dist/assets/${url}`)
+          !existsSync(
+            url.startsWith("/")
+              ? `dist/${url.startsWith(buildBase) ? url.slice(buildBase.length) : url.slice(1)}`
+              : `dist/assets/${url}`,
+          )
         )
           throw new Error("Missing asset " + url);
       }

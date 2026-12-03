@@ -1,3 +1,4 @@
+import Icon from "../ui/Icon";
 import { Link } from "react-router";
 import { asset } from "../../lib/assets";
 export default function AboutContent() {
@@ -36,7 +37,7 @@ export default function AboutContent() {
             şekillendiririz.
           </p>
           <Link className="viva-text-link" to="/contact">
-            Birlikte neler üretebiliriz? <span aria-hidden="true">↗</span>
+            Birlikte neler üretebiliriz? <Icon name="arrow-up-right" />
           </Link>
         </div>
       </div>

@@ -1,3 +1,4 @@
+import Icon from "../ui/Icon";
 import { Link } from "react-router";
 import { navigation } from "../../data/company";
 import { services } from "../../data/services";
@@ -77,7 +78,7 @@ export default function Footer() {
               aria-label="Dijitalde Megriva imzası — Megriva web sitesini aç"
             >
               <span className="megriva-signature-mark" aria-hidden="true">
-                m<span>↗</span>
+                m<Icon name="arrow-up-right" />
               </span>
               <span>
                 Dijitalde <strong>Megriva</strong> imzası.

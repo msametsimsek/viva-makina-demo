@@ -1,3 +1,4 @@
+import Icon from "../components/ui/Icon";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { useSearchParams } from "react-router";
 import { services } from "../data/services";
@@ -260,7 +261,7 @@ export default function ContactPage() {
                     disabled={!canSend}
                     aria-describedby="whatsapp-help"
                   >
-                    WhatsApp’tan Gönder <span aria-hidden="true">↗</span>
+                    WhatsApp’tan Gönder <Icon name="arrow-up-right" />
                   </button>
                 </div>
               </div>
@@ -312,7 +313,7 @@ export default function ContactPage() {
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    WhatsApp’tan Gönder ↗
+                    WhatsApp’tan Gönder <Icon name="arrow-up-right" />
                   </a>
                 )}
                 <button
@@ -323,7 +324,7 @@ export default function ContactPage() {
                     document.getElementById("contact-name")?.focus();
                   }}
                 >
-                  Bilgileri düzenle ↑
+                  Bilgileri düzenle <Icon name="arrow-up" />
                 </button>
               </section>
             )}

@@ -1,0 +1,174 @@
+{
+  "engine": "Headless Chromium; not real iOS Safari",
+  "results": [
+    {
+      "width": 320,
+      "route": "",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 320,
+      "route": "",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 320,
+      "route": "",
+      "overflow": "none"
+    },
+    {
+      "width": 320,
+      "route": "contact",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 320,
+      "route": "contact",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 320,
+      "route": "contact",
+      "overflow": "none"
+    },
+    {
+      "width": 320,
+      "route": "services/fason-imalat",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 320,
+      "route": "services/fason-imalat",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 320,
+      "route": "services/fason-imalat",
+      "overflow": "none"
+    },
+    {
+      "width": 390,
+      "route": "",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 390,
+      "route": "",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 390,
+      "route": "",
+      "overflow": "none"
+    },
+    {
+      "width": 390,
+      "route": "contact",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 390,
+      "route": "contact",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 390,
+      "route": "contact",
+      "overflow": "none"
+    },
+    {
+      "width": 390,
+      "route": "services/fason-imalat",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 390,
+      "route": "services/fason-imalat",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 390,
+      "route": "services/fason-imalat",
+      "overflow": "none"
+    },
+    {
+      "width": 768,
+      "route": "",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 768,
+      "route": "",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 768,
+      "route": "",
+      "overflow": "none"
+    },
+    {
+      "width": 768,
+      "route": "contact",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 768,
+      "route": "contact",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 768,
+      "route": "contact",
+      "overflow": "none"
+    },
+    {
+      "width": 768,
+      "route": "services/fason-imalat",
+      "scrollY": 0,
+      "menu": "passed"
+    },
+    {
+      "width": 768,
+      "route": "services/fason-imalat",
+      "scrollY": 850,
+      "menu": "passed"
+    },
+    {
+      "width": 768,
+      "route": "services/fason-imalat",
+      "overflow": "none"
+    },
+    {
+      "width": 1440,
+      "route": "",
+      "overflow": "none"
+    },
+    {
+      "width": 1440,
+      "route": "contact",
+      "overflow": "none"
+    },
+    {
+      "width": 1440,
+      "route": "services/fason-imalat",
+      "overflow": "none"
+    }
+  ],
+  "errors": []
+}

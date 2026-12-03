@@ -1,3 +1,4 @@
+import Icon from "../components/ui/Icon";
 import { Link, useParams } from "react-router";
 import { services } from "../data/services";
 import { asset } from "../lib/assets";
@@ -47,7 +48,7 @@ export default function ServiceDetailsPage() {
                 to={`/contact?service=${service.id}`}
                 className="btn btn-primary service-detail-quote"
               >
-                Teklif Al <span aria-hidden="true">↗</span>
+                Teklif Al <Icon name="arrow-up-right" />
               </Link>
             </div>
           </div>

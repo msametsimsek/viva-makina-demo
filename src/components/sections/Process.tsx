@@ -1,27 +1,28 @@
+import Icon from "../ui/Icon";
 const steps = [
   {
     n: "01",
     title: "İhtiyacınızı anlatın",
     body: "Kullanım amacı, ölçüler ve varsa teknik çiziminizi paylaşın.",
-    icon: "↗",
+    icon: "message-square",
   },
   {
     n: "02",
     title: "Kapsamı netleştirelim",
     body: "Malzeme, adet ve teslim beklentinizi birlikte değerlendirelim.",
-    icon: "⌘",
+    icon: "sliders",
   },
   {
     n: "03",
     title: "Üretimi şekillendirelim",
     body: "İmalatınızı üzerinde anlaşılan gereksinimlere göre ele alalım.",
-    icon: "⚙",
+    icon: "tool",
   },
   {
     n: "04",
     title: "Teslimi planlayalım",
     body: "Tamamlanan işin teslim sürecini birlikte organize edelim.",
-    icon: "✓",
+    icon: "check-square",
   },
 ];
 export default function Process() {
@@ -44,7 +45,7 @@ export default function Process() {
               <li key={n} className={`process-node node-${n}`}>
                 <div className="node-heading">
                   <span className="node-icon" aria-hidden="true">
-                    {icon}
+                    <Icon name={icon} />
                   </span>
                   <span className="node-index">ADIM {n}</span>
                 </div>

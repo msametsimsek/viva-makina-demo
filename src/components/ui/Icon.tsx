@@ -1,4 +1,10 @@
 const paths: Record<string, string> = {
+  "arrow-up-right": "M7 17 17 7M7 7h10v10",
+  "message-square": "M21 4H3v13h5l4 4 4-4h5V4Z M7 8h10M7 12h6",
+  sliders: "M4 6h6m4 0h6M4 12h2m4 0h10M4 18h10m4 0h2M10 3v6M6 9v6M14 15v6",
+  tool: "m14 6 4-4a6 6 0 0 1-7 8L4 17a2.1 2.1 0 0 0 3 3l7-7a6 6 0 0 0 8-7l-4 4-4-4Z",
+  play: "m8 5 11 7-11 7V5Z",
+  pause: "M8 5v14M16 5v14",
   check: "M5 12l4 4L19 6",
   "check-square": "M9 12l2 2 4-5M4 4h16v16H4z",
   "arrow-right": "M4 12h16m-7-7 7 7-7 7",

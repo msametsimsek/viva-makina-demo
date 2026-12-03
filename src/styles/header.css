@@ -226,3 +226,48 @@ html {
     transition: none;
   }
 }
+
+/* The menu is a second grid row and must contribute to sticky header height. */
+.mobile-menu[hidden] {
+  display: none !important;
+}
+@media (max-width: 991.98px) {
+  .site-header .header-inner,
+  .site-header[data-scrolled="true"] .header-inner {
+    height: auto;
+    min-height: var(--header-height-compact);
+    grid-template-rows: var(--header-height-compact) auto;
+    align-items: center;
+  }
+  .site-header {
+    isolation: isolate;
+    background: #fff;
+  }
+  .mobile-menu {
+    position: static;
+    grid-column: 1/-1;
+    grid-row: 2;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    background: #fff;
+    padding: 8px 0 calc(12px + env(safe-area-inset-bottom, 0px));
+    max-height: calc(100dvh - var(--header-height-compact));
+    overflow-y: auto;
+  }
+  .mobile-menu.is-open {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+  }
+  .mobile-menu .nav-link {
+    display: block;
+    position: static;
+    flex-shrink: 0;
+    margin: 0;
+    min-height: 48px;
+    padding: 14px 8px;
+    line-height: 1.5;
+    background: #fff;
+  }
+}

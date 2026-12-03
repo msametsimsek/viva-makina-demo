@@ -1,3 +1,4 @@
+import Icon from "../ui/Icon";
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import { asset } from "../../lib/assets";
@@ -94,10 +95,10 @@ export default function Hero() {
             <p className="hero-description">{slide.body}</p>
             <div className="hero-actions">
               <Link to="/contact" className="btn btn-primary px-4 py-3">
-                Projenizi Anlatın <span aria-hidden="true">↗</span>
+                Projenizi Anlatın <Icon name="arrow-up-right" />
               </Link>
               <Link to={slide.to} className="hero-secondary">
-                Çözümü İnceleyin <span aria-hidden="true">→</span>
+                Çözümü İnceleyin <Icon name="arrow-right" />
               </Link>
             </div>
           </div>
@@ -130,7 +131,7 @@ export default function Hero() {
             paused ? "Otomatik geçişi başlat" : "Otomatik geçişi duraklat"
           }
         >
-          {paused ? "▶" : "Ⅱ"}
+          <Icon name={paused ? "play" : "pause"} />
         </button>
       </div>
     </section>

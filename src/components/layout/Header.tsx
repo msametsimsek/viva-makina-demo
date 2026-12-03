@@ -67,6 +67,15 @@ export default function Header() {
     };
   }, []);
 
+  useEffect(() => {
+    const desktop = window.matchMedia("(min-width: 992px)");
+    const closeOnDesktop = () => {
+      if (desktop.matches) setOpen(false);
+    };
+    desktop.addEventListener("change", closeOnDesktop);
+    return () => desktop.removeEventListener("change", closeOnDesktop);
+  }, []);
+
   const closeMenu = () => {
     setOpen(false);
     toggle.current?.focus();
@@ -78,7 +87,7 @@ export default function Header() {
         <div className="container">
           <span>Fason imalat · Kaynak · Büküm · Özel makine</span>
           <Link to="/contact">
-            İhtiyacınıza özel üretim <span aria-hidden="true">↗</span>
+            İhtiyacınıza özel üretim <Icon name="arrow-up-right" />
           </Link>
         </div>
       </div>
@@ -116,7 +125,7 @@ export default function Header() {
             ))}
           </nav>
           <Link to="/contact" className="btn btn-primary header-quote">
-            Teklif Al <span aria-hidden="true">↗</span>
+            Teklif Al <Icon name="arrow-up-right" />
           </Link>
           <button
             ref={toggle}
@@ -131,6 +140,7 @@ export default function Header() {
           </button>
           <nav
             id="main-menu"
+            hidden={!open}
             className={`mobile-menu${open ? " is-open" : ""}`}
             aria-label="Ana gezinme"
           >
