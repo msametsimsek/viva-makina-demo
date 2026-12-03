@@ -1,0 +1,80 @@
+{
+  "kind": "ReactDOMServer verification; not production SSR",
+  "results": [
+    {
+      "url": "/",
+      "render": "passed",
+      "htmlBytes": 13587
+    },
+    {
+      "url": "/about",
+      "render": "passed",
+      "htmlBytes": 8034
+    },
+    {
+      "url": "/services",
+      "render": "passed",
+      "htmlBytes": 9446
+    },
+    {
+      "url": "/services?category=steel",
+      "render": "passed",
+      "htmlBytes": 6915
+    },
+    {
+      "url": "/services?q=olmayan",
+      "render": "passed",
+      "htmlBytes": 6237
+    },
+    {
+      "url": "/services?q=bukum",
+      "render": "passed",
+      "htmlBytes": 6927
+    },
+    {
+      "url": "/services/fason-imalat",
+      "render": "passed",
+      "htmlBytes": 8281
+    },
+    {
+      "url": "/services/kaynakli-imalat",
+      "render": "passed",
+      "htmlBytes": 8281
+    },
+    {
+      "url": "/services/bukum-isleri",
+      "render": "passed",
+      "htmlBytes": 8281
+    },
+    {
+      "url": "/services/ozel-makine",
+      "render": "passed",
+      "htmlBytes": 8281
+    },
+    {
+      "url": "/services/unknown",
+      "render": "passed",
+      "htmlBytes": 5333
+    },
+    {
+      "url": "/contact?service=fason-imalat",
+      "render": "passed",
+      "htmlBytes": 8655
+    },
+    {
+      "url": "/missing",
+      "render": "passed",
+      "htmlBytes": 5279
+    },
+    {
+      "url": "/contact?service=unknown",
+      "render": "passed",
+      "htmlBytes": 8655
+    },
+    {
+      "url": "/services?category=unknown",
+      "render": "passed",
+      "htmlBytes": 6218
+    }
+  ]
+}

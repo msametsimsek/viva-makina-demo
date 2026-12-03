@@ -1,0 +1,172 @@
+{
+  "scope": "Local HTTP fetch only; not browser navigation, paint, LCP, CLS, INP or real hosting latency. CSS/fonts/images are checked for HTTP integrity, not visual appearance.",
+  "devStartupMs": 26.73,
+  "devInitialTransform": {
+    "samples": 1,
+    "medianMs": 16.51,
+    "p95Ms": 16.51
+  },
+  "devWarmTransform": {
+    "samples": 15,
+    "medianMs": 1.18,
+    "p95Ms": 150.38
+  },
+  "refresh": [
+    {
+      "path": "/",
+      "samples": 15,
+      "medianMs": 3.27,
+      "p95Ms": 81.42
+    },
+    {
+      "path": "/about",
+      "samples": 15,
+      "medianMs": 1.22,
+      "p95Ms": 1.84
+    },
+    {
+      "path": "/services",
+      "samples": 15,
+      "medianMs": 1.06,
+      "p95Ms": 2.3
+    },
+    {
+      "path": "/contact",
+      "samples": 15,
+      "medianMs": 0.79,
+      "p95Ms": 8.49
+    },
+    {
+      "path": "/services/fason-imalat",
+      "samples": 15,
+      "medianMs": 0.92,
+      "p95Ms": 1.13
+    },
+    {
+      "path": "/services/bukum-isleri",
+      "samples": 15,
+      "medianMs": 0.88,
+      "p95Ms": 2.95
+    },
+    {
+      "path": "/services/kaynakli-imalat",
+      "samples": 15,
+      "medianMs": 0.76,
+      "p95Ms": 3.06
+    },
+    {
+      "path": "/services/ozel-makine",
+      "samples": 15,
+      "medianMs": 0.7,
+      "p95Ms": 3.83
+    }
+  ],
+  "assets": [
+    {
+      "name": "AboutPage-Bfcz7n9u.js",
+      "bytes": 476,
+      "gzip": 322
+    },
+    {
+      "name": "ContactPage--m2rm9qP.js",
+      "bytes": 8378,
+      "gzip": 2985
+    },
+    {
+      "name": "NotFoundPage-CXtt0FxO.js",
+      "bytes": 772,
+      "gzip": 429
+    },
+    {
+      "name": "PageHeader-Dlv0pH2o.js",
+      "bytes": 742,
+      "gzip": 347
+    },
+    {
+      "name": "ServiceDetailsPage-CU3BjWW-.js",
+      "bytes": 1754,
+      "gzip": 730
+    },
+    {
+      "name": "ServicesPage-D0VXJ_Jy.js",
+      "bytes": 1993,
+      "gzip": 947
+    },
+    {
+      "name": "about-C-V0PLQG.webp",
+      "bytes": 56612,
+      "gzip": 56650
+    },
+    {
+      "name": "carousel-1-D6jrNdO5.webp",
+      "bytes": 96666,
+      "gzip": 96714
+    },
+    {
+      "name": "carousel-2-CwQclp1e.webp",
+      "bytes": 96990,
+      "gzip": 97038
+    },
+    {
+      "name": "carousel-3-Ds8gJEaf.webp",
+      "bytes": 81836,
+      "gzip": 81879
+    },
+    {
+      "name": "index-DsgLEGve.css",
+      "bytes": 271040,
+      "gzip": 42957
+    },
+    {
+      "name": "index-r4wC2NY7.js",
+      "bytes": 279745,
+      "gzip": 88366
+    },
+    {
+      "name": "manrope-cyrillic-wght-normal-Dvxsihut.woff2",
+      "bytes": 14500,
+      "gzip": 14523
+    },
+    {
+      "name": "manrope-greek-wght-normal-DL7QRZyv.woff2",
+      "bytes": 9444,
+      "gzip": 9467
+    },
+    {
+      "name": "manrope-latin-ext-wght-normal-Ch3YOpNY.woff2",
+      "bytes": 15120,
+      "gzip": 15143
+    },
+    {
+      "name": "manrope-latin-wght-normal-DHIcAJRg.woff2",
+      "bytes": 24836,
+      "gzip": 24864
+    },
+    {
+      "name": "manrope-vietnamese-wght-normal-usUDDRr7.woff2",
+      "bytes": 8520,
+      "gzip": 8543
+    },
+    {
+      "name": "service-1-D-eOxG2G.webp",
+      "bytes": 27184,
+      "gzip": 27212
+    },
+    {
+      "name": "service-2-C6UMDngG.webp",
+      "bytes": 26830,
+      "gzip": 26858
+    },
+    {
+      "name": "service-4-BDxYViEE.webp",
+      "bytes": 15640,
+      "gzip": 15663
+    },
+    {
+      "name": "service-6-D-Ndm5Gb.webp",
+      "bytes": 25280,
+      "gzip": 25308
+    }
+  ],
+  "assetCount": 21
+}

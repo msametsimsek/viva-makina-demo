@@ -1,0 +1,228 @@
+:root {
+  --header-height-expanded: 86px;
+  --header-height-compact: 64px;
+  --header-scroll-enter: 88;
+  --header-scroll-exit: 40;
+  --header-transition: 225ms;
+  --header-logo-size: 1.875rem;
+  --header-logo-size-compact: 1.625rem;
+  --header-logo-size-mobile: 1.75rem;
+}
+
+html {
+  scroll-padding-top: var(--header-height-compact);
+}
+
+:target {
+  scroll-margin-top: calc(var(--header-height-compact) + 1rem);
+}
+
+.contact-strip {
+  min-height: 34px;
+  font-size: 0.8125rem;
+  line-height: 1.25;
+}
+
+.contact-strip-inner,
+.contact-strip-details,
+.contact-strip-item {
+  display: flex;
+  align-items: center;
+}
+
+.contact-strip-inner {
+  min-height: 34px;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.contact-strip-details {
+  gap: 1.25rem;
+}
+
+.contact-strip-item {
+  min-width: 0;
+  gap: 0.45rem;
+  color: inherit;
+}
+
+.contact-strip-item .icon {
+  width: 14px;
+  height: 14px;
+}
+
+.contact-strip-item span {
+  overflow-wrap: anywhere;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  box-shadow: 0 3px 15px #0000000d;
+}
+
+.header-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  height: var(--header-height-expanded);
+  transition: height var(--header-transition) ease;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 0;
+  gap: clamp(0.75rem, 1.5vw, 1.5rem);
+}
+
+.header-nav-left {
+  grid-column: 1;
+  padding-right: clamp(1rem, 2vw, 2rem);
+}
+
+.header-brand {
+  grid-column: 2;
+  grid-row: 1;
+  justify-self: center;
+  font-size: var(--header-logo-size);
+  white-space: nowrap;
+  transition: font-size var(--header-transition) ease;
+}
+
+.header-nav-right {
+  grid-column: 3;
+  padding-left: clamp(1rem, 2vw, 2rem);
+}
+
+.header-nav .nav-link {
+  padding: 0.75rem 0;
+  color: var(--bs-dark);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+.header-nav .nav-link:hover,
+.header-nav .nav-link.active,
+.mobile-menu .nav-link:hover,
+.mobile-menu .nav-link.active {
+  color: #95621c;
+}
+
+.header-menu-toggle,
+.mobile-menu {
+  display: none;
+}
+
+.site-header[data-scrolled="true"] .header-inner {
+  height: var(--header-height-compact);
+}
+
+.site-header[data-scrolled="true"] .header-brand {
+  font-size: var(--header-logo-size-compact);
+}
+
+@media (max-width: 991.98px) {
+  .header-inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: minmax(var(--header-height-compact), auto) auto;
+    height: auto;
+    min-height: var(--header-height-compact);
+    transition: none;
+  }
+
+  .header-nav {
+    display: none;
+  }
+
+  .header-brand {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+    font-size: var(--header-logo-size-mobile);
+  }
+
+  .header-menu-toggle {
+    display: inline-flex;
+    grid-column: 2;
+    grid-row: 1;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    color: var(--bs-dark);
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 0;
+  }
+
+  .header-menu-toggle .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .mobile-menu {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    max-height: calc(100vh - var(--header-height-compact));
+    max-height: calc(100dvh - var(--header-height-compact));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0 0 0.5rem;
+  }
+
+  .mobile-menu.is-open {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .mobile-menu .nav-link {
+    padding: 0.8rem 0.25rem;
+    color: var(--bs-dark);
+    border-top: 1px solid #eee;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .site-header[data-scrolled="true"] .header-inner {
+    min-height: var(--header-height-compact);
+  }
+
+  .site-header[data-scrolled="true"] .header-brand {
+    font-size: var(--header-logo-size-mobile);
+  }
+}
+
+@media (max-width: 767.98px) {
+  .contact-strip-inner {
+    justify-content: flex-end;
+  }
+
+  .contact-strip-inner > .contact-strip-item {
+    display: none;
+  }
+
+  .contact-strip-details {
+    gap: 0.85rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .contact-strip {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header-inner,
+  .header-brand {
+    transition: none;
+  }
+}

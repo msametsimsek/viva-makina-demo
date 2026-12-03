@@ -1,0 +1,579 @@
+/* One type scale shared by the entire site. */
+:root {
+  --font-body: "Manrope Variable", Arial, Helvetica, sans-serif;
+  --font-heading: var(--font-body);
+  --type-body: 1rem;
+  --type-small: 0.875rem;
+  --type-label: 0.875rem;
+  --type-h1: clamp(2rem, 3.6vw, 3.25rem);
+  --type-h2: clamp(1.625rem, 2.65vw, 2.25rem);
+  --type-h3: 1.125rem;
+  --leading-body: 1.75;
+  --leading-heading: 1.22;
+  --bs-body-font-family: var(--font-body);
+}
+body {
+  font-family: var(--font-body);
+  font-size: var(--type-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+}
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: var(--leading-heading);
+  text-wrap: balance;
+}
+h1,
+.display-4,
+.page-header h1 {
+  font-size: var(--type-h1);
+  font-weight: 700;
+}
+h2,
+.display-6 {
+  font-size: var(--type-h2);
+  font-weight: 700;
+}
+h3 {
+  font-size: var(--type-h3);
+}
+p {
+  line-height: var(--leading-body);
+}
+.viva-slider h1 {
+  font-size: clamp(2.125rem, 4.4vw, 3.75rem);
+  line-height: 1.13;
+  font-weight: 700;
+  max-width: 23ch;
+}
+.hero-description {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.14em;
+  font-weight: 700;
+}
+.btn {
+  font-family: inherit;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  font-weight: 700;
+}
+.header-nav .nav-link {
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.header-quote {
+  font-size: 0.8125rem;
+}
+.hero-secondary {
+  font-size: 0.8125rem;
+}
+.service .service-item h3 {
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+.service .service-item p,
+.process-node p {
+  font-size: 0.875rem;
+  line-height: 1.8;
+}
+.service .service-item .btn-light {
+  font-size: 0.8125rem;
+}
+.process-node h3 {
+  font-size: 1.0625rem;
+}
+.viva-section-heading > p,
+.process-intro > p:last-child {
+  font-size: 0.875rem;
+}
+.viva-cta p,
+.footer p {
+  font-size: 0.875rem;
+}
+.viva-band span {
+  font-size: 0.8125rem;
+}
+.slide-tabs button {
+  font-size: 0.75rem;
+}
+.copyright span {
+  font-size: 0.75rem;
+}
+.page-intro {
+  font-size: 1rem;
+  max-width: 56ch;
+}
+.page-header {
+  padding-block: clamp(2.75rem, 5vw, 4rem);
+}
+/* Quote page: a short brief beside a clearly grouped form. */
+.quote-section {
+  background: #f5f6f2;
+  padding: clamp(36px, 5vw, 72px) 0;
+}
+.quote-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.35fr);
+  gap: clamp(30px, 5vw, 72px);
+  align-items: start;
+}
+.quote-aside {
+  padding-top: 12px;
+}
+.quote-aside h2 {
+  font-size: clamp(25px, 2.5vw, 32px);
+  margin-bottom: 22px;
+}
+.quote-aside > p:not(.eyebrow) {
+  font-size: 0.9375rem;
+  max-width: 36ch;
+}
+.quote-guide {
+  margin-top: 32px;
+  padding-top: 26px;
+  border-top: 1px solid #dce2d7;
+}
+.quote-guide h3 {
+  font-size: 0.9375rem;
+  margin-bottom: 16px;
+}
+.quote-guide ul {
+  padding-left: 19px;
+  margin: 0;
+}
+.quote-guide li {
+  font-size: 0.875rem;
+  padding-left: 5px;
+  margin-bottom: 10px;
+  line-height: 1.7;
+}
+.quote-guide li::marker {
+  color: #977334;
+}
+.quote-demo {
+  border-left: 2px solid #b18c47;
+  padding: 4px 0 4px 16px;
+  margin-top: 32px;
+}
+.quote-demo-tag {
+  font-size: 0.625rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #765520;
+}
+.quote-demo p {
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  margin: 8px 0 0;
+}
+.quote-card {
+  min-width: 0;
+  background: #fff;
+  border: 1px solid #e1e6dc;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px #20322a06;
+  padding: clamp(24px, 3vw, 40px);
+}
+.quote-card-intro {
+  border-bottom: 1px solid #e8ece4;
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+}
+.quote-card-intro .eyebrow {
+  display: block;
+  font-size: 0.625rem;
+  margin-bottom: 12px;
+}
+.quote-card-intro h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+.quote-card-intro p {
+  font-size: 0.75rem;
+  margin: 0;
+  color: #616c64;
+}
+.quote-form fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0 0 30px;
+  min-width: 0;
+}
+.quote-form legend {
+  float: none;
+  width: auto;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #263b31;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.quote-form legend > span {
+  display: grid;
+  place-items: center;
+  background: #f1f3eb;
+  color: #75602f;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  font-size: 0.625rem;
+}
+.quote-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px 18px;
+}
+.quote-field {
+  min-width: 0;
+}
+.quote-full {
+  grid-column: 1/-1;
+}
+.quote-form label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #2c3c33;
+  margin-bottom: 9px;
+  line-height: 1.5;
+}
+.quote-form label > span {
+  color: #896021;
+}
+.quote-form label small {
+  font-size: 0.6875rem;
+  color: #626d65;
+  font-weight: 400;
+  margin-left: 5px;
+}
+.quote-form input,
+.quote-form select,
+.quote-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #cdd5c9;
+  border-radius: 6px;
+  background: #fcfdfb;
+  color: #26382e;
+  padding: 12px 13px;
+  font-size: 1rem;
+  line-height: 1.5;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.quote-form input,
+.quote-form select {
+  min-height: 49px;
+}
+.quote-form textarea {
+  resize: vertical;
+  min-height: 144px;
+}
+.quote-form input:hover,
+.quote-form select:hover,
+.quote-form textarea:hover {
+  border-color: #9ba992;
+}
+.quote-form input:focus,
+.quote-form select:focus,
+.quote-form textarea:focus {
+  outline: 2px solid #9b782f !important;
+  outline-offset: 2px;
+  border-color: #9b782f;
+  background: #fff;
+  box-shadow: none;
+}
+.field-hint {
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: #626c64;
+  margin: -2px 0 10px;
+}
+.quote-submit {
+  border-top: 1px solid #e8ece4;
+  padding-top: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.quote-submit p {
+  font-size: 0.6875rem;
+  line-height: 1.7;
+  max-width: 25ch;
+  margin: 0;
+}
+.quote-submit .btn {
+  padding: 13px 22px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  min-height: 48px;
+}
+.quote-submit .btn span {
+  margin-left: 18px;
+}
+.quote-preview {
+  margin-top: 28px;
+  padding: 22px;
+  background: #f3f6ed;
+  border: 1px solid #d4ddca;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.quote-preview h3 {
+  font-size: 1.125rem;
+}
+.preview-note {
+  font-size: 0.8125rem;
+}
+.quote-preview dl {
+  margin: 20px 0;
+}
+.quote-preview dl > div {
+  padding: 10px 0;
+  border-top: 1px solid #dce4d3;
+}
+.quote-preview dt {
+  font-size: 0.6875rem;
+  color: #5a6858;
+  font-weight: 600;
+}
+.quote-preview dd {
+  font-size: 0.875rem;
+  white-space: pre-wrap;
+  margin: 5px 0 0;
+  color: #26382e;
+}
+.preview-edit {
+  border: 0;
+  background: transparent;
+  color: #76511b;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  padding: 8px 0;
+  min-height: 44px;
+}
+@media (max-width: 991px) {
+  .quote-layout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    max-width: 740px;
+  }
+  .quote-aside h2 br {
+    display: none;
+  }
+  .quote-aside > p:not(.eyebrow) {
+    max-width: 62ch;
+  }
+  .quote-guide {
+    margin-top: 20px;
+    padding-top: 20px;
+  }
+  .quote-guide ul {
+    display: flex;
+    gap: 12px 32px;
+    flex-wrap: wrap;
+  }
+  .quote-demo {
+    margin-top: 18px;
+  }
+  .viva-slider h1 {
+    font-size: clamp(2.125rem, 5.5vw, 3rem);
+  }
+}
+@media (max-width: 767px) {
+  .quote-card {
+    padding: 24px 20px;
+    border-radius: 9px;
+  }
+  .quote-fields {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .quote-full {
+    grid-column: auto;
+  }
+  .quote-form label small {
+    font-size: 0.6875rem;
+  }
+  .quote-submit {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+  }
+  .quote-submit p {
+    max-width: none;
+  }
+  .quote-submit .btn {
+    width: 100%;
+  }
+  .quote-card-intro h2 {
+    font-size: 1.375rem;
+  }
+  .quote-aside h2 {
+    font-size: 1.625rem;
+  }
+  .quote-guide ul {
+    display: block;
+  }
+  .quote-preview {
+    padding: 18px;
+  }
+  .viva-slider h1 {
+    font-size: clamp(2rem, 8.6vw, 2.75rem);
+  }
+  .hero-description {
+    font-size: 0.9375rem;
+  }
+  .viva-slider {
+    min-height: 640px;
+    height: 640px;
+  }
+  .viva-slider .hero-description {
+    min-height: 88px;
+  }
+  .slide-tabs button {
+    font-size: 0.625rem;
+  }
+  .eyebrow {
+    font-size: 0.625rem;
+  }
+  .header-quote {
+    font-size: 0.6875rem;
+  }
+  .service .service-item h3 {
+    font-size: 1.125rem;
+  }
+  .footer-heading {
+    font-size: 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .quote-form input,
+  .quote-form select,
+  .quote-form textarea {
+    transition: none;
+  }
+}
+
+/* Follow the quote form within its grid, below the sticky site header. */
+@media (min-width: 992px) and (min-height: 700px) {
+  .quote-aside {
+    position: sticky;
+    top: calc(var(--header-height-expanded, 86px) + 20px);
+    align-self: start;
+  }
+}
+/* Shared Megriva footer signature. */
+.megriva-signature {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  color: #d0d8d0 !important;
+  font-size: 12px;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+}
+.megriva-signature strong {
+  font-weight: 700;
+  color: #f4f7f2;
+  transition: color 0.2s;
+}
+.megriva-signature-mark {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  border: 1px solid #7e9bc060;
+  background: #2563eb12;
+  border-radius: 7px;
+  color: #a7c1ff;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1;
+  flex-shrink: 0;
+}
+.megriva-signature-mark > span {
+  position: absolute;
+  right: 2px;
+  top: 1px;
+  font-size: 9px;
+  color: #a7c1ff;
+}
+.megriva-signature:hover strong,
+.megriva-signature:focus-visible strong {
+  color: #a7c1ff;
+}
+.copyright .container {
+  align-items: center;
+}
+.megriva-signature:focus-visible {
+  outline-color: #a7c1ff !important;
+  border-radius: 4px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .megriva-signature strong {
+    transition: none;
+  }
+}
+
+.quote-submit-whatsapp {
+  align-items: stretch;
+  flex-direction: column;
+  gap: 16px;
+}
+.quote-submit-whatsapp > p {
+  max-width: none;
+  font-size: 12px;
+}
+.quote-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 12px;
+}
+.quote-actions .btn {
+  white-space: normal;
+}
+.quote-actions .btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.preview-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 8px 16px 8px 0;
+  font-size: 12px;
+}
+@media (max-width: 767px) {
+  .quote-actions {
+    flex-direction: column;
+  }
+  .quote-actions .btn {
+    width: 100%;
+  }
+}

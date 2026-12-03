@@ -1,0 +1,177 @@
+/********** Template CSS **********/
+
+.back-to-top {
+  position: fixed;
+  display: none;
+  right: 30px;
+  bottom: 30px;
+  z-index: 99;
+}
+
+.fw-medium {
+  font-weight: 600;
+}
+
+.mt-6 {
+  margin-top: 5rem;
+}
+
+.mb-6 {
+  margin-bottom: 5rem;
+}
+
+.pt-6 {
+  padding-top: 5rem;
+}
+
+.pb-6 {
+  padding-bottom: 5rem;
+}
+
+/*** Button ***/
+.btn {
+  transition: 0.5s;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.btn-primary,
+.btn-outline-primary:hover {
+  color: var(--bs-light);
+}
+
+.btn-secondary,
+.btn-outline-secondary:hover {
+  color: var(--bs-dark);
+}
+
+.btn-square {
+  width: 38px;
+  height: 38px;
+}
+
+.btn-sm-square {
+  width: 32px;
+  height: 32px;
+}
+
+.btn-lg-square {
+  width: 48px;
+  height: 48px;
+}
+
+.btn-xl-square {
+  width: 60px;
+  height: 60px;
+}
+
+.btn-xxl-square {
+  width: 75px;
+  height: 75px;
+}
+
+.btn-square,
+.btn-sm-square,
+.btn-lg-square,
+.btn-xl-square,
+.btn-xxl-square {
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: normal;
+}
+
+/*** Service ***/
+.service .service-item {
+  position: relative;
+  margin-top: 45px;
+}
+
+.service .service-inner {
+  position: relative;
+  height: 100%;
+  margin-top: 45px;
+  background: var(--bs-white);
+  box-shadow: 0 0 45px rgba(0, 0, 0, 0.05);
+}
+
+.service .service-inner::before {
+  position: absolute;
+  content: "";
+  width: 100%;
+  height: 0;
+  left: 0;
+  bottom: 0;
+  transition: 1s;
+  background: var(--bs-primary);
+}
+
+.service .service-inner:hover::before {
+  height: 100%;
+  top: 0;
+}
+
+.service .service-item img {
+  margin-top: -45px;
+  padding-left: 45px;
+}
+
+.service .service-item * {
+  position: relative;
+  transition: 0.5s;
+  z-index: 1;
+}
+
+.service .service-item:hover h5,
+.service .service-item:hover p {
+  color: var(--bs-white);
+}
+
+.service .service-item:hover a {
+  padding-left: 45px !important;
+}
+
+/*** Footer ***/
+.footer .btn.btn-link {
+  display: block;
+  margin-bottom: 5px;
+  padding: 0;
+  text-align: left;
+  color: var(--bs-secondary);
+  font-weight: normal;
+  text-transform: capitalize;
+  transition: 0.3s;
+}
+
+.footer .btn.btn-link::before {
+  position: relative;
+  content: "\f105";
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  color: var(--bs-primary);
+  margin-right: 10px;
+}
+
+.footer .btn.btn-link:hover {
+  color: var(--bs-primary);
+  letter-spacing: 1px;
+  box-shadow: none;
+}
+
+.copyright {
+  background: #222222;
+}
+
+.copyright a {
+  color: var(--bs-white);
+}
+
+.copyright a:hover {
+  color: var(--bs-primary);
+}
+.page-header {
+  background:
+    linear-gradient(#000b, #000b),
+    url(../assets/images/carousel-1.webp) center/cover;
+}

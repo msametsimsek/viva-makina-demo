@@ -1,0 +1,67 @@
+[
+  {
+    "name": "AboutPage-Bqdbh3BT.js",
+    "bytes": 580,
+    "gzip": 371
+  },
+  {
+    "name": "ContactCta-zjtxZV8R.js",
+    "bytes": 673,
+    "gzip": 426
+  },
+  {
+    "name": "ContactPage-C8ca9XzG.js",
+    "bytes": 8367,
+    "gzip": 2987
+  },
+  {
+    "name": "HomePage-DkcEk2ls.js",
+    "bytes": 4655,
+    "gzip": 1893
+  },
+  {
+    "name": "NotFoundPage-DU1XuJTM.js",
+    "bytes": 772,
+    "gzip": 431
+  },
+  {
+    "name": "PageHeader-DYOn_GyX.js",
+    "bytes": 773,
+    "gzip": 370
+  },
+  {
+    "name": "Process-Ck7aOBPz.js",
+    "bytes": 3027,
+    "gzip": 1228
+  },
+  {
+    "name": "Seo-FEz-RXzO.js",
+    "bytes": 267,
+    "gzip": 225
+  },
+  {
+    "name": "ServiceDetailsPage-yDX0t7ND.js",
+    "bytes": 1573,
+    "gzip": 779
+  },
+  {
+    "name": "ServiceGrid-BgDqfeOj.js",
+    "bytes": 764,
+    "gzip": 418
+  },
+  {
+    "name": "ServicesPage-B21_uV72.js",
+    "bytes": 2070,
+    "gzip": 987
+  },
+  {
+    "name": "index-DDzWkC2O.css",
+    "bytes": 267918,
+    "gzip": 39448
+  },
+  {
+    "name": "index-fwQhcJsg.js",
+    "bytes": 270480,
+    "gzip": 85923
+  }
+]

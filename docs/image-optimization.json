@@ -1,0 +1,50 @@
+[
+  {
+    "original": "about.jpg",
+    "deployed": "about.webp",
+    "before": 67242,
+    "after": 56612
+  },
+  {
+    "original": "carousel-3.jpg",
+    "deployed": "carousel-3.webp",
+    "before": 97890,
+    "after": 81836
+  },
+  {
+    "original": "service-4.jpg",
+    "deployed": "service-4.webp",
+    "before": 22345,
+    "after": 15640
+  },
+  {
+    "original": "carousel-1.jpg",
+    "deployed": "carousel-1.webp",
+    "before": 110947,
+    "after": 96666
+  },
+  {
+    "original": "service-6.jpg",
+    "deployed": "service-6.webp",
+    "before": 32286,
+    "after": 25280
+  },
+  {
+    "original": "service-2.jpg",
+    "deployed": "service-2.webp",
+    "before": 32420,
+    "after": 26830
+  },
+  {
+    "original": "service-1.jpg",
+    "deployed": "service-1.webp",
+    "before": 33040,
+    "after": 27184
+  },
+  {
+    "original": "carousel-2.jpg",
+    "deployed": "carousel-2.webp",
+    "before": 114168,
+    "after": 96990
+  }
+]
